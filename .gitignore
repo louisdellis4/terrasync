@@ -22,3 +22,11 @@ Thumbs.db
 
 # Dépendances
 pubspec.lock
+
+node_modules/
+flutter_run.log
+flutter_run_err.log
+verify_*.png
+verify_*.mjs
+package.json
+package-lock.json
